@@ -1,3 +1,5 @@
+> **Correction, December 2026:** the scores in this report are wrong (for example, an F1 of 0%). The correct results are in the [README](README.md).
+
 # Financial Risk Assessment — Portfolio Report
 **Date:** 2025-08-17  
 **Analyst:** Ali Moiez  
