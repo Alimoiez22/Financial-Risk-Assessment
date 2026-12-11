@@ -1,5 +1,7 @@
 # Financial Risk Assessment
 
+**[Project report (PDF)](report/Project_Report.pdf)** · [read it on GitHub](report/Project_Report.md)
+
 Predicting loan default with logistic regression and a random forest, on a **synthetic** dataset of 10,000 customers.
 
 **Main finding:** both models score above 99%, and that is a warning, not a success. The label in this dataset follows a simple rule, so there is almost nothing to learn. I keep the project because spotting that is the useful part.
